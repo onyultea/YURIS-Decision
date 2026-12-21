@@ -1,0 +1,21 @@
+YURIS-Decision
+Copyright 2026 ONYULTEA
+
+This release contains LoRA adapters and inference code developed by ONYULTEA
+(https://onyultea.kr), licensed under the Apache License, Version 2.0.
+
+YURIS-Decision is used with the model chinhnc/Quyet-1.0-Large
+(https://huggingface.co/chinhnc/Quyet-1.0-Large), which is licensed under the
+Apache License, Version 2.0 ("Quyet by Chinh Nguyen", built on
+google/gemma-4-31B-it). That model is not redistributed here; its license and
+notice apply to it unchanged.
+
+ensemble/amos_readout.py re-implements the published serving readout of
+Amos 1 medium (mukaddamzaid/amos-1-medium,
+https://huggingface.co/mukaddamzaid/amos-1-medium), which is licensed under
+the Apache License, Version 2.0. Amos 1 medium is a third-party model: its
+weights are not redistributed here, and its license and notice apply to it
+unchanged.
+
+All product names mentioned in this repository are the property of their
+respective owners.
